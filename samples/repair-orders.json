@@ -1,0 +1,5 @@
+{
+  "orders":[{"reference":"R-4","incident":"W-12","beneficiary":"T34","facility":"PU-519","vendor":"Repair-H","proofs":["RS-778"],"workItems":["WINDING","STARTER"],"terms":"assisted","authorizer":"I-River","status":"ACCEPTED","maxMinor":65000,"validTo":"2027-01-14T17:00:00Z"}],
+  "milestones":[{"repair":"R-4","record":"M-91","workItems":["STARTER"],"certificate":"VND-22","readyAt":"2027-01-08T10:00:00Z","knownAt":"2027-01-09T09:00:00Z","acceptedBy":"I-River"}],
+  "resumption":[{"incident":"W-12","tenant":"T50","asset":"DB-815","usable":["delivery","cold-storage"],"openAt":"2027-01-06T06:00:00Z","knownAt":"2027-01-06T10:00:00Z"}]
+}
