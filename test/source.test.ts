@@ -22,3 +22,14 @@ test('实付、银行受理及旧件估价能分别定位原收款对象', () =>
   const recovery = JSON.parse(read('recovery.json'));
   assert(recovery.disposals.every(item => losses.some(loss => loss.proof === item.proof && loss.subject === item.asset)));
 });
+
+test('修复授权、工作交付和恢复营业使用不同证据', () => {
+  const { orders, milestones, resumption } = JSON.parse(read('repair-orders.json'));
+  assert(orders.every(order => order.proofs.every(proof => losses.some(row => row.proof === proof))));
+  for (const event of milestones) {
+    const order = orders.find(item => item.reference === event.repair);
+    assert(order && event.workItems.every(item => order.workItems.includes(item)));
+    assert(event.knownAt >= event.readyAt && event.certificate);
+  }
+  assert(resumption.every(item => losses.some(loss => loss.subject === item.asset && loss.holder === item.tenant)));
+});
