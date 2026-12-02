@@ -1,0 +1,9 @@
+{
+  "period":"2027A","currency":"XPR",
+  "incidents":[{"incident":"W-12","starts":"2027-01-04T06:00:00Z","ends":"2027-01-06T06:00:00Z","areas":["S-3","S-4","S-5"]},{"incident":"W-18","starts":"2027-01-06T06:00:00Z","ends":"2027-01-08T06:00:00Z","areas":["S-3","S-4"]}],
+  "layers":[
+    {"id":"L-01","holder":"T34","areas":["S-3"],"components":["equipment","rent"],"deductibleMinor":15000,"attachMinor":15000,"limitMinor":210000,"aggregateMinor":350000,"payors":{"I-River":0.6,"I-Bank":0.4},"order":1},
+    {"id":"L-03","holder":"H11","areas":["S-3","S-4"],"components":["equipment","shell"],"deductibleMinor":0,"attachMinor":225000,"limitMinor":800000,"aggregateMinor":990000,"payors":{"I-Pearl":1},"order":2},
+    {"id":"L-07","holder":"T50","areas":["S-4"],"components":["business"],"waitHours":12,"deductibleMinor":0,"attachMinor":0,"limitMinor":200000,"aggregateMinor":470000,"payors":{"I-Frost":1},"order":1}
+  ]
+}

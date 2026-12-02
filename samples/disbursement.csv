@@ -1,0 +1,3 @@
+transferRef,layer,proof,payee,status,amountMinor,currency
+BB-302,L-01,RS-778,T34,SETTLED,68000,XPR
+BB-310,L-01,RS-779,T34,ACCEPTED,9000,XPR

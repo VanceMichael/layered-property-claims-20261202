@@ -1,0 +1,4 @@
+{"lossKey":"Q-771","subject":"PU-519","area":"S-3","peril":"WATER","kind":"equipment","proof":"RS-778","holder":"T34","occurredAt":"2027-01-05T01:00:00Z","knownAt":"2027-01-05T15:15:00Z","amountMinor":219000}
+{"lossKey":"Q-772","subject":"PU-519","area":"S-3","peril":"WATER","kind":"rent","proof":"RS-779","holder":"T34","occurredAt":"2027-01-05T09:00:00Z","knownAt":"2027-01-05T16:00:00Z","amountMinor":19200}
+{"lossKey":"Q-778","subject":"DB-815","area":"S-4","peril":"WATER","kind":"business","proof":"BI-34","holder":"T50","occurredAt":"2027-01-05T02:00:00Z","knownAt":"2027-01-06T07:00:00Z","amountMinor":57000,"restoredAt":"2027-01-06T06:00:00Z"}
+{"lossKey":"Q-801","subject":"PU-519","area":"S-3","peril":"WATER","kind":"equipment","proof":"RS-790","holder":"T34","occurredAt":"2027-01-06T07:00:00Z","knownAt":"2027-01-08T15:15:00Z","amountMinor":319000}
